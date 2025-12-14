@@ -12,8 +12,9 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 from pathlib import Path
 
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent 
 
 
 # Quick-start development settings - unsuitable for production
@@ -26,6 +27,7 @@ SECRET_KEY = 'django-insecure-10y*@j_@3-@xci9b=a&h&oi&d4_j(!kq5#x=r#(_j6z^!3i@(8
 DEBUG = True
 
 ALLOWED_HOSTS = []
+# ALLOWED_HOSTS = [] (ANTIGUO)
 
 
 # Application definition
@@ -103,9 +105,10 @@ AUTH_PASSWORD_VALIDATORS = [
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
 
-LANGUAGE_CODE = 'en-us'
+LANGUAGE_CODE = 'es-ar'
 
-TIME_ZONE = 'UTC'
+TIME_ZONE = TIME_ZONE = 'America/Argentina/Buenos_Aires'
+# TIME_ZONE = 'UTC'
 
 USE_I18N = True
 
